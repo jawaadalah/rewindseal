@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rewindseal"
+version = "1.0.0"
+description = "A time machine for AI-agent work sessions — snapshot any folder into sealed, content-addressed marks, see exactly what changed, and rewind byte-for-byte to any earlier point. Single-file Python, stdlib only, no LLM, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["cli", "ai-agents", "snapshots", "rollback", "restore", "integrity", "developer-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/jawaadalah/rewindseal"
+Repository = "https://github.com/jawaadalah/rewindseal"
+
+[project.scripts]
+rewindseal = "rewindseal:main"
+
+[tool.setuptools]
+py-modules = ["rewindseal", "selftest"]
